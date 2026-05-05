@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 760" role="img" aria-labelledby="title desc">
+  <title id="title">nvitop running on MetaX GPUs through mx-smi</title>
+  <desc id="desc">A terminal-style capture showing nvitop reporting eight MetaX C500 GPUs, KMD version 2.16.0, and MACA version 3.0.0.8.</desc>
+  <defs>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#101318"/>
+      <stop offset="0.62" stop-color="#171b1f"/>
+      <stop offset="1" stop-color="#202018"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="1320" height="760" fill="#ece9df"/>
+  <rect x="70" y="58" width="1180" height="640" rx="18" fill="url(#screen)" filter="url(#shadow)"/>
+  <rect x="70" y="58" width="1180" height="42" rx="18" fill="#2b2b27"/>
+  <circle cx="100" cy="80" r="7" fill="#e05f4f"/>
+  <circle cx="124" cy="80" r="7" fill="#dfad3d"/>
+  <circle cx="148" cy="80" r="7" fill="#55b26a"/>
+  <text x="622" y="85" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#d8d4c8">nvitop --once</text>
+  <text x="104" y="137" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#d7e0d3">Tue May 05 10:35:42 2026</text>
+  <text x="104" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#f1ead8">NVITOP 1.6.3.dev13</text>
+  <text x="488" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#9ed9c5">KMD Version: 2.16.0</text>
+  <text x="850" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#f3ca72">MACA Version: 3.0.0.8</text>
+  <line x1="104" y1="202" x2="1218" y2="202" stroke="#69695f" stroke-width="1"/>
+  <text x="104" y="237" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#bcb8ab">GPU  Name        Bus-Id        Memory-Usage       GPU-Util   Power</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">
+    <text x="104" y="282" fill="#f4f0e7">0  MetaX C500   0000:08:00.0</text>
+    <rect x="512" y="263" width="250" height="17" rx="4" fill="#33342e"/>
+    <rect x="512" y="263" width="210" height="17" rx="4" fill="#45b985"/>
+    <text x="785" y="282" fill="#d8d4c8">53.62GiB / 64.00GiB</text>
+    <text x="1025" y="282" fill="#9ed9c5">65%</text>
+    <text x="1105" y="282" fill="#f3ca72">199W</text>
+    <text x="104" y="324" fill="#f4f0e7">1  MetaX C500   0000:09:00.0</text>
+    <rect x="512" y="305" width="250" height="17" rx="4" fill="#33342e"/>
+    <rect x="512" y="305" width="211" height="17" rx="4" fill="#45b985"/>
+    <text x="785" y="324" fill="#d8d4c8">53.89GiB / 64.00GiB</text>
+    <text x="1025" y="324" fill="#9ed9c5">64%</text>
+    <text x="1105" y="324" fill="#f3ca72">195W</text>
+    <text x="104" y="366" fill="#f4f0e7">2  MetaX C500   0000:0e:00.0</text>
+    <rect x="512" y="347" width="250" height="17" rx="4" fill="#33342e"/>
+    <rect x="512" y="347" width="210" height="17" rx="4" fill="#45b985"/>
+    <text x="785" y="366" fill="#d8d4c8">53.63GiB / 64.00GiB</text>
+    <text x="1025" y="366" fill="#9ed9c5">68%</text>
+    <text x="1105" y="366" fill="#f3ca72">192W</text>
+    <text x="104" y="408" fill="#f4f0e7">3  MetaX C500   0000:11:00.0</text>
+    <rect x="512" y="389" width="250" height="17" rx="4" fill="#33342e"/>
+    <rect x="512" y="389" width="209" height="17" rx="4" fill="#45b985"/>
+    <text x="785" y="408" fill="#d8d4c8">53.37GiB / 64.00GiB</text>
+    <text x="1025" y="408" fill="#9ed9c5">67%</text>
+    <text x="1105" y="408" fill="#f3ca72">186W</text>
+    <text x="104" y="450" fill="#f4f0e7">4  MetaX C500   0000:32:00.0</text>
+    <rect x="512" y="431" width="250" height="17" rx="4" fill="#33342e"/>
+    <rect x="512" y="431" width="210" height="17" rx="4" fill="#45b985"/>
+    <text x="785" y="450" fill="#d8d4c8">53.60GiB / 64.00GiB</text>
+    <text x="1025" y="450" fill="#9ed9c5">65%</text>
+    <text x="1105" y="450" fill="#f3ca72">181W</text>
+    <text x="104" y="492" fill="#f4f0e7">5  MetaX C500   0000:38:00.0</text>
+    <rect x="512" y="473" width="250" height="17" rx="4" fill="#33342e"/>
+    <rect x="512" y="473" width="211" height="17" rx="4" fill="#45b985"/>
+    <text x="785" y="492" fill="#d8d4c8">53.88GiB / 64.00GiB</text>
+    <text x="1025" y="492" fill="#9ed9c5">67%</text>
+    <text x="1105" y="492" fill="#f3ca72">184W</text>
+    <text x="104" y="534" fill="#f4f0e7">6  MetaX C500   0000:3b:00.0</text>
+    <rect x="512" y="515" width="250" height="17" rx="4" fill="#33342e"/>
+    <rect x="512" y="515" width="210" height="17" rx="4" fill="#45b985"/>
+    <text x="785" y="534" fill="#d8d4c8">53.63GiB / 64.00GiB</text>
+    <text x="1025" y="534" fill="#9ed9c5">69%</text>
+    <text x="1105" y="534" fill="#f3ca72">176W</text>
+    <text x="104" y="576" fill="#f4f0e7">7  MetaX C500   0000:3c:00.0</text>
+    <rect x="512" y="557" width="250" height="17" rx="4" fill="#33342e"/>
+    <rect x="512" y="557" width="210" height="17" rx="4" fill="#45b985"/>
+    <text x="785" y="576" fill="#d8d4c8">53.60GiB / 64.00GiB</text>
+    <text x="1025" y="576" fill="#9ed9c5">64%</text>
+    <text x="1105" y="576" fill="#f3ca72">179W</text>
+  </g>
+  <line x1="104" y1="614" x2="1218" y2="614" stroke="#69695f" stroke-width="1"/>
+  <text x="104" y="651" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#d8d4c8">Processes: No running processes found</text>
+  <text x="892" y="651" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#a8a394">Backend: mx-smi</text>
+</svg>
